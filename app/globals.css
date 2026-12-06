@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: #0a0a0b;
+  color: #f4f4f5;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+/* Thin scrollbar for the hourly strip */
+.hourly-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.hourly-scroll::-webkit-scrollbar-thumb {
+  background: #2e2e33;
+  border-radius: 999px;
+}
