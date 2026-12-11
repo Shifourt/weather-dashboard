@@ -5,6 +5,8 @@ today's hourly temperatures. Built with Next.js 14, TypeScript and
 Tailwind CSS. Weather data comes from the free
 [Open-Meteo](https://open-meteo.com/) API — no API key needed.
 
+🔗 **Live demo:** https://weather-dashboard-pi-lac.vercel.app/
+
 ## Features
 
 - **City search** — type any city name, pick from live suggestions
@@ -46,3 +48,9 @@ npm start
 - Forecast: `https://api.open-meteo.com/v1/forecast`
 - Geocoding: `https://geocoding-api.open-meteo.com/v1/search`
 - No API key, no account, no env vars needed.
+
+---
+
+Built by [Shifat Hossain](https://github.com/Shifourt) ·
+[Portfolio](https://shifathossain.vercel.app) ·
+[LinkedIn](https://www.linkedin.com/in/shifathere/)
